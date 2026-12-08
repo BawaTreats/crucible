@@ -37,7 +37,7 @@ soroban-env-host = { version = "28.0.2", features = ["testutils"], optional = tr
 crucible-macros = { workspace = true, optional = true }
 ed25519-dalek = { version = "2.1", features = ["rand_core"], optional = true }
 k256 = { version = "0.13", features = ["ecdsa", "arithmetic", "pkcs8"], optional = true }
-p256 = { version = "0.13", features = ["ecdsa", "arithmetic", "pkcs8"], optional = true }
+p256 = { version = "0.14", features = ["ecdsa", "arithmetic", "pkcs8"], optional = true }
 rand = { version = "0.8", optional = true }
 rand_chacha = { version = "0.3", optional = true }
 

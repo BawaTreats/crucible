@@ -39,7 +39,7 @@ ed25519-dalek = { version = "2.1", features = ["rand_core"], optional = true }
 k256 = { version = "0.13", features = ["ecdsa", "arithmetic", "pkcs8"], optional = true }
 p256 = { version = "0.13", features = ["ecdsa", "arithmetic", "pkcs8"], optional = true }
 rand = { version = "0.8", optional = true }
-rand_chacha = { version = "0.3", optional = true }
+rand_chacha = { version = "0.9", optional = true }
 
 [dev-dependencies]
 static_assertions = "1.1.0"
